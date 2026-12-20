@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>رنگین‌کمان جمعه · درس ۷ هدیه‌های آسمان پنجم · بازی تعاملی</title>
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pink:#ffd9e8; --lav:#e3d9ff; --mint:#d4f5e9; --cream:#fff8e7; --peach:#ffe3cc;
+  --gold:#e8b84b; --deep:#5b3a8c; --deep2:#7a4fb5; --ink:#3a2a5a; --ok:#2e9e6b; --bad:#d9534f;
+  --shadow:0 8px 24px rgba(91,58,140,.18);
+  --y-night:#1a1235; --y-night2:#2d1b52; --y-pome:#c62828; --y-pome2:#e53935; --y-gold:#ffd36a; --y-gold2:#e8a92b;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{min-height:100%}
+body{
+  font-family:'Vazirmatn',Tahoma,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 15% 10%, #ffe9f4 0, transparent 45%),
+    radial-gradient(circle at 85% 15%, #e8f0ff 0, transparent 45%),
+    radial-gradient(circle at 50% 90%, #e6fff4 0, transparent 50%),
+    linear-gradient(160deg,#fdf6ff,#f3f7ff 50%,#f6fff9);
+  min-height:100vh;
+  overflow-x:hidden;
+  padding:10px;
+  display:flex;justify-content:center;
+}
+body:before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:
+    radial-gradient(2px 2px at 20px 30px,#e8b84b55,transparent),
+    radial-gradient(2px 2px at 120px 90px,#b48cff55,transparent),
+    radial-gradient(1.5px 1.5px at 200px 40px,#ff9ecb55,transparent);
+  background-size:260px 220px;
+  animation:drift 50s linear infinite;
+}
+@keyframes drift{to{background-position:-520px 440px}}
+.screen{display:none;width:100%;max-width:820px;position:relative;z-index:1;animation:fadeIn .5s ease}
+.screen.on{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(14px)}}
+.panel{
+  background:linear-gradient(160deg,#fffdf8,#fff6fb 60%,#f4fbff);
+  border:3px solid #fff;
+  border-radius:26px;
+  box-shadow:var(--shadow),0 0 0 6px #ffffffaa,0 0 0 9px #e3d9ff;
+  padding:22px 20px;
+  position:relative;
+  overflow:hidden;
+}
+.panel:after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(circle at 90% 0,#ffe3cc66,transparent 40%),radial-gradient(circle at 0 100%,#d4f5e966,transparent 40%);
+}
+.panel.rainbow{
+  background:
+    radial-gradient(circle at 20% 10%, #ffd36a22, transparent 40%),
+    radial-gradient(circle at 80% 90%, #c6282822, transparent 45%),
+    linear-gradient(160deg,#241640,#1a1235 55%,#0f0a24);
+  border:3px solid #ffd36a;
+  box-shadow:0 0 0 6px #ffffff22,0 0 0 9px #ffd36a,0 20px 50px #000a;
+  color:#fff8e7;
+}
+.panel.rainbow:after{
+  background:
+    radial-gradient(circle at 90% 0,#ffd36a33,transparent 45%),
+    radial-gradient(circle at 0 100%,#c6282833,transparent 45%);
+}
+.panel.rainbow h1{color:#ffd36a;text-shadow:0 2px 0 #0006,0 0 30px #ffd36a88}
+.panel.rainbow .sub{color:#ffd9e8}
+.panel.rainbow .teacher{color:#ffd36a;background:linear-gradient(90deg,transparent,#c6282866,transparent)}
+.panel.rainbow label{color:#ffd9e8}
+.panel.rainbow input[type=text]{
+  background:#0f0a24;border-color:#ffd36a;color:#fff8e7;
+  box-shadow:inset 0 2px 8px #0008,0 0 14px #ffd36a44;
+}
+.panel.rainbow input[type=text]:focus{border-color:#fff;box-shadow:0 0 0 4px #ffd36a66}
+.panel.rainbow .btn{
+  background:linear-gradient(#e53935,#c62828);
+  box-shadow:0 6px 0 #7a1414,0 0 22px #e5393566;
+}
+.panel.rainbow .btn:active{box-shadow:0 2px 0 #7a1414}
+.rainbow-decor{position:absolute;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.rainbow-decor span{position:absolute;font-size:1.6rem;opacity:.9;animation:floatY 4s ease-in-out infinite}
+.rainbow-decor span:nth-child(1){top:10px;right:14px;animation-delay:0s}
+.rainbow-decor span:nth-child(2){top:20px;left:16px;animation-delay:.6s}
+.rainbow-decor span:nth-child(3){bottom:14px;right:20px;animation-delay:1.2s}
+.rainbow-decor span:nth-child(4){bottom:18px;left:14px;animation-delay:1.8s}
+.rainbow-decor span:nth-child(5){top:50%;left:6px;animation-delay:.3s}
+.rainbow-decor span:nth-child(6){top:50%;right:6px;animation-delay:1s}
+@keyframes floatY{50%{transform:translateY(-10px) rotate(-6deg)}}
+
+h1,h2,h3{font-family:'Noto Nastaliq Urdu','Vazirmatn',serif;line-height:1.9}
+h1{font-size:2.2rem;color:var(--deep);text-align:center;text-shadow:0 2px 0 #fff,0 4px 10px #c9b3ff66}
+.sub{text-align:center;color:var(--deep2);font-weight:700;margin-top:2px;font-size:1rem}
+.teacher{
+  text-align:center;font-family:'Noto Nastaliq Urdu',serif;font-size:1.15rem;color:#b3598a;margin-top:6px;
+  background:linear-gradient(90deg,transparent,#ffe0ef,transparent);padding:4px 0;border-radius:12px;
+}
+.hero{
+  display:flex;justify-content:center;align-items:center;gap:8px;margin:8px 0 4px;font-size:3.2rem;filter:drop-shadow(0 6px 10px #b48cff55)
+}
+.hero span{animation:float 3s ease-in-out infinite}
+.hero span:nth-child(2){animation-delay:.4s}
+.hero span:nth-child(3){animation-delay:.8s}
+.hero span:nth-child(4){animation-delay:1.2s}
+@keyframes float{50%{transform:translateY(-10px) rotate(-4deg)}}
+label{display:block;font-weight:700;margin:10px 0 4px;color:var(--deep)}
+input[type=text]{
+  width:100%;font:inherit;font-size:1.1rem;padding:12px 14px;border:3px solid #d9c8ff;border-radius:16px;
+  background:#fff;color:var(--ink);outline:none;text-align:center;box-shadow:inset 0 2px 6px #e3d9ff66;
+}
+input[type=text]:focus{border-color:var(--gold);box-shadow:0 0 0 4px #e8b84b44}
+.btn{
+  font:inherit;font-weight:700;font-size:1.05rem;cursor:pointer;border:0;border-radius:16px;padding:12px 22px;
+  color:#fff;background:linear-gradient(#9a6bff,#6a3fc4);box-shadow:0 6px 0 #4a2a8a,0 0 18px #b48cff66;transition:.12s;
+}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 #4a2a8a}
+.btn.alt{background:linear-gradient(#ffd36a,#e8a92b);color:#4a2c14;box-shadow:0 6px 0 #a06f1a}
+.btn.alt:active{box-shadow:0 2px 0 #a06f1a}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.center{text-align:center;margin-top:14px}
+.top{display:flex;align-items:center;gap:8px;justify-content:space-between;flex-wrap:wrap;margin-bottom:6px}
+.chip{
+  background:linear-gradient(#fff,#f3ecff);border:2px solid #d9c8ff;border-radius:30px;padding:4px 14px;
+  font-weight:700;color:var(--deep);font-size:.95rem;box-shadow:0 3px 0 #e3d9ff
+}
+.mute{cursor:pointer;font-size:1.2rem;background:#fff;border:2px solid #d9c8ff;border-radius:50%;width:40px;height:40px;box-shadow:0 3px 0 #e3d9ff}
+.bar{height:12px;border-radius:8px;background:#e9e1ff;overflow:hidden;border:2px solid #d9c8ff;margin:6px 0}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffd36a,#9a6bff);transition:width .4s}
+.stage{font-weight:700;color:var(--deep2);text-align:center;font-size:1rem;margin-top:4px}
+.q{font-size:1.25rem;font-weight:700;line-height:1.9;text-align:center;margin:10px 0;color:var(--ink)}
+.q small{display:block;font-size:.95rem;color:#7a6a9a;font-weight:600}
+.slots,.pool{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:10px 0}
+.slot{min-width:48px;height:52px;border:3px dashed #b9a6e8;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;font-weight:700;background:#fff}
+.slot.f{border-style:solid;background:#fff3cf}
+.tile{font:inherit;font-size:1.4rem;font-weight:700;min-width:48px;height:50px;border-radius:12px;border:2px solid #9a6bff;background:linear-gradient(#fff3ff,#e3d9ff);color:var(--deep);cursor:pointer;box-shadow:0 4px 0 #b9a6e8}
+.tile:disabled{opacity:.25}
+.msg{min-height:28px;text-align:center;font-weight:700;margin-top:6px}
+.msg.ok{color:var(--ok)}.msg.bad{color:var(--bad)}
+.shake{animation:sh .4s}
+@keyframes sh{25%{transform:translateX(-9px)}75%{transform:translateX(9px)}}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:10px}
+.bk{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stars{font-size:2.2rem;text-align:center;letter-spacing:4px}
+
+/* اسباب‌بازی وضو، تیمم و غسل */
+.wudu-wrap,.tayammum-wrap,.ghusl-wrap{display:flex;flex-direction:column;align-items:center;gap:10px;margin:10px 0}
+.wudu-figure,.tayammum-figure,.ghusl-figure{width:200px;height:340px;position:relative;filter:drop-shadow(0 10px 18px #b48cff66)}
+.wudu-figure svg,.tayammum-figure svg,.ghusl-figure svg{width:100%;height:100%}
+.wudu-figure .part,.tayammum-figure .part,.ghusl-figure .part{opacity:.35;transition:.45s;transform-box:fill-box;transform-origin:center}
+.wudu-figure .part.on,.tayammum-figure .part.on,.ghusl-figure .part.on{opacity:1;filter:drop-shadow(0 0 8px #ffd36a) drop-shadow(0 0 16px #ffb30066)}
+.wudu-seq{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:8px 0}
+.wudu-seq .step{
+  width:74px;height:74px;border-radius:16px;border:3px solid #b9a6e8;background:linear-gradient(#fff,#f3ecff);display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.62rem;font-weight:700;color:var(--deep);cursor:pointer;box-shadow:0 4px 0 #e3d9ff;transition:.15s;text-align:center;padding:2px;line-height:1.3
+}
+.wudu-seq .step .ico{font-size:1.4rem}
+.wudu-seq .step.sel{border-color:var(--gold);background:#fff3cf;transform:scale(1.06)}
+.wudu-seq .step.done{background:#d4f5e9;border-color:var(--ok);opacity:.75;cursor:default}
+.wudu-seq .step:active{transform:scale(.95)}
+
+/* دوش غسل */
+.ghusl-stage{position:relative;width:200px;height:340px}
+.ghusl-stage .shower{
+  position:absolute;top:-6px;left:50%;transform:translateX(-50%);
+  font-size:2.2rem;z-index:6;filter:drop-shadow(0 2px 4px #0004);
+  transition:.3s;
+}
+.ghusl-stage .shower.on{animation:showerPulse .6s ease-in-out infinite}
+@keyframes showerPulse{50%{transform:translateX(-50%) scale(1.12)}}
+.ghusl-stage .drops{position:absolute;inset:0;pointer-events:none;z-index:5;overflow:hidden;border-radius:10px}
+.ghusl-stage .drops i{
+  position:absolute;top:6px;font-size:.9rem;opacity:0;
+  animation:dropFall 1s linear infinite;
+}
+.ghusl-stage .drops.on i{opacity:.95}
+@keyframes dropFall{
+  0%{transform:translateY(0);opacity:.9}
+  100%{transform:translateY(300px);opacity:0}
+}
+.ghusl-stage .drops i:nth-child(1){left:20%;animation-delay:0s}
+.ghusl-stage .drops i:nth-child(2){left:35%;animation-delay:.15s}
+.ghusl-stage .drops i:nth-child(3){left:50%;animation-delay:.3s}
+.ghusl-stage .drops i:nth-child(4){left:65%;animation-delay:.45s}
+.ghusl-stage .drops i:nth-child(5){left:80%;animation-delay:.6s}
+.ghusl-stage .drops i:nth-child(6){left:42%;animation-delay:.75s}
+
+/* کارنامه A4 */
+.a4{
+  width:100%;max-width:720px;margin:0 auto;background:#fff;border-radius:6px;
+  box-shadow:0 10px 30px #0003;padding:28px 30px;position:relative;
+  font-family:'Vazirmatn',sans-serif;overflow:hidden;
+  background:
+    radial-gradient(circle at 15% 8%, #ffd36a22, transparent 40%),
+    radial-gradient(circle at 85% 92%, #c6282822, transparent 45%),
+    linear-gradient(160deg,#fffdf8,#fff6fb 60%,#f4fbff);
+}
+.a4:before{content:"";position:absolute;inset:10px;border:3px solid var(--y-gold);border-radius:6px;pointer-events:none}
+.a4:after{content:"";position:absolute;inset:16px;border:1px dashed #c62828;border-radius:6px;pointer-events:none}
+.a4 h1{font-family:'Noto Nastaliq Urdu',serif;font-size:1.8rem;color:#c62828;margin-bottom:2px;text-shadow:0 2px 0 #fff,0 4px 10px #ffd36a66}
+.a4 .sub{font-size:.95rem;color:#5b3a8c}
+.a4 .teacher{color:#c62828;background:linear-gradient(90deg,transparent,#ffd36a66,transparent)}
+.a4 .head{text-align:center;margin-bottom:10px;position:relative;z-index:1}
+.a4 .meta{display:flex;justify-content:space-between;gap:10px;font-size:.9rem;margin:10px 0;flex-wrap:wrap;position:relative;z-index:1}
+.a4 .meta div{background:#fff3cf;border-radius:10px;padding:6px 12px;border:1px solid #e8b84b}
+.a4 .meta b{color:#5b3a8c}
+.a4 .scorebox{display:flex;justify-content:center;align-items:center;gap:10px;margin:14px 0;position:relative;z-index:1}
+.a4 .scorebox .num{font-size:2.4rem;font-weight:800;color:#c62828;background:#fff3cf;border:3px solid #e8b84b;border-radius:16px;padding:6px 18px;box-shadow:0 0 18px #ffd36a66}
+.a4 .scorebox .of{font-size:1.1rem;color:#7a6a9a}
+.a4 .hafez{margin:10px 0;font-size:.95rem;position:relative;z-index:1}
+.a4 .feedback{font-size:.9rem;position:relative;z-index:1}
+.a4 .foot{display:flex;justify-content:space-between;font-size:.85rem;margin-top:14px;position:relative;z-index:1}
+.a4 .stamp{position:absolute;bottom:26px;left:34px;width:90px;height:90px;border:3px solid #c62828;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Noto Nastaliq Urdu',serif;font-size:.7rem;color:#c62828;transform:rotate(-12deg);opacity:.75;z-index:2;background:#fff8}
+.a4 .stars{font-size:1.6rem;margin:4px 0;text-align:center}
+
+@media(max-width:560px){
+  h1{font-size:1.7rem}.q{font-size:1.05rem}.panel{padding:16px 14px}
+  .wudu-figure,.tayammum-figure,.ghusl-figure{width:170px;height:290px}
+  .ghusl-stage{width:170px;height:290px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ================= صفحه ورودی ================= -->
+<section class="screen on" id="s-start">
+  <div class="panel rainbow">
+    <div class="rainbow-decor"><span>🌈</span><span>🌷</span><span>✨</span><span>⭐</span><span>📖</span><span>💖</span></div>
+    <div class="hero"><span>🌈</span><span>🌷</span><span>📖</span><span>✨</span></div>
+    <h1>رنگین‌کمان جمعه</h1>
+    <div class="sub">درس هفتم هدیه‌های آسمان پنجم &nbsp;·&nbsp; وضو، تیمم و غسل</div>
+    <div class="teacher">آموزگار: سارا مرادنژاد</div>
+    <label for="nm">نام و نام خانوادگی دانش‌آموز:</label>
+    <input type="text" id="nm" maxlength="30" autocomplete="off" placeholder="اینجا بنویس…">
+    <div class="center"><button class="btn" id="go">🚀 شروع ماجراجویی</button></div>
+  </div>
+</section>
+
+<!-- ================= صفحه بازی ================= -->
+<section class="screen" id="s-game">
+  <div class="panel">
+    <div class="top">
+      <span class="chip" id="who">👤 —</span>
+      <span class="chip">⭐ امتیاز: <span id="pts">۰</span> از ۲۶</span>
+      <button class="mute" id="mute" title="صدا">🔊</button>
+    </div>
+    <div class="bar"><i id="prog"></i></div>
+    <div class="stage" id="stage"></div>
+    <div class="q" id="q"></div>
+    <div id="area"></div>
+    <div class="msg" id="msg"></div>
+    <div class="row"><button class="btn alt" id="hint">💡 راهنما</button><button class="btn" id="next" style="display:none">بعدی ◀</button></div>
+  </div>
+</section>
+
+<!-- ================= کارنامه ================= -->
+<section class="screen" id="s-report">
+  <div class="panel" style="padding:14px">
+    <div class="a4" id="a4">
+      <div class="head">
+        <h1>🏆 کارنامه ماجراجویی</h1>
+        <div class="sub">هدیه‌های آسمان پنجم · درس هفتم: رنگین‌کمان جمعه</div>
+        <div class="teacher">آموزگار: سارا مرادنژاد</div>
+      </div>
+      <div class="meta">
+        <div>نام دانش‌آموز: <b id="r-name">—</b></div>
+        <div>تاریخ: <b id="r-date">—</b></div>
+        <div>روز هفته: <b id="r-day">—</b></div>
+      </div>
+      <div class="scorebox">
+        <span class="num" id="r-score">۰</span>
+        <span class="of">از ۲۶ امتیاز</span>
+      </div>
+      <div class="stars" id="r-stars">⭐⭐⭐</div>
+      <div class="hafez" id="r-hafez"></div>
+      <div class="feedback" id="r-feedback"></div>
+      <div class="foot">
+        <span>امضای آموزگار: ....................</span>
+        <span>مهر: ....................</span>
+      </div>
+      <div class="stamp">مهر<br>جمعه</div>
+    </div>
+    <div class="center" style="margin-top:14px">
+      <button class="btn" id="saveImg">📸 ذخیره عکس کارنامه</button>
+      <button class="btn alt" id="again">🔄 بازی دوباره</button>
+    </div>
+  </div>
+</section>
+
+<script>
+/* ============ ابزارها ============ */
+const $ = id => document.getElementById(id);
+const fa = n => String(n).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+const shuf = a => [...a].sort(() => Math.random() - .5);
+const show = id => document.querySelectorAll('.screen').forEach(s => s.classList.toggle('on', s.id === id));
+
+/* ============ صدا ============ */
+let ac, musicOn = true, mt = null;
+function initAudio(){
+  if(!ac){ const A = window.AudioContext || window.webkitAudioContext; if(!A) return; ac = new A(); }
+  if(ac.state === 'suspended') ac.resume();
+}
+function tone(f, t, d, type = 'sine', v = .08){
+  if(!ac || !musicOn) return;
+  const o = ac.createOscillator(), g = ac.createGain();
+  o.type = type; o.frequency.value = f;
+  g.gain.setValueAtTime(.0001, t);
+  g.gain.linearRampToValueAtTime(v, t + .03);
+  g.gain.exponentialRampToValueAtTime(.0001, t + d);
+  o.connect(g); g.connect(ac.destination);
+  o.start(t); o.stop(t + d + .05);
+}
+const sfx = {
+  tap(){ initAudio(); if(ac) tone(900, ac.currentTime, .06, 'triangle', .07); },
+  ok(){ initAudio(); if(!ac) return; [0,4,7,9].forEach((n,i)=>tone(440*Math.pow(2,n/12)*2, ac.currentTime+i*.09, .28, 'triangle', .1)); },
+  bad(){ initAudio(); if(!ac) return; const t=ac.currentTime; tone(160,t,.25,'sawtooth',.08); tone(120,t+.12,.25,'sawtooth',.07); },
+  win(){ initAudio(); if(!ac) return; [0,2,4,6,7,9,7,9].forEach((n,i)=>tone(440*Math.pow(2,n/12)*2, ac.currentTime+i*.13, .45, 'triangle', .11)); }
+};
+function startMusic(){
+  initAudio(); if(!ac || mt) return;
+  const sc = [0,2,4,5,7,9,11,12], pat = [0,2,4,2,3,5,4,2,1,3,5,4,2,0,1,2];
+  let step = 0;
+  mt = setInterval(() => {
+    if(!musicOn) return;
+    const i = step % pat.length, t = ac.currentTime + .05;
+    tone(220 * Math.pow(2, sc[pat[i]]/12), t, .4, 'triangle', .04);
+    if(i % 4 === 0) tone(110, t, 1.4, 'sine', .05);
+    step++;
+  }, 380);
+}
+
+/* ============ وضعیت بازی ============ */
+let name = '', i = 0, pts = 0, wrong = 0, done = false, timers = [];
+let globalPointerCleanup = null;
+
+/* ============ سوالات ============ */
+/* مراحل ۱ تا ۳: فعالیت تعاملی وضو، تیمم و غسل (با SVG)
+   مراحل ۴ تا ۲۳: ۲۰ سوال چهارگزینه‌ای درس هفتم «رنگین‌کمان جمعه» */
+const Q = [
+  /* ===== فعالیت‌های تعاملی ===== */
+  {
+    st: 'درس ۷ · فعالیت ۱ · مراحل وضو',
+    q: '📿 مراحل وضو را به ترتیب روی آدمک کامل کن.<small>روی هر مرحله بزن تا بخش مربوطه روی آدمک روشن شود.</small>',
+    t: 'wudu',
+    hint: 'اول نیت، بعد صورت، دست راست، دست چپ، مسح سر، پای راست، پای چپ'
+  },
+  {
+    st: 'درس ۷ · فعالیت ۲ · مراحل تیمم',
+    q: '🏜️ مراحل تیمم را به ترتیب روی آدمک کامل کن.<small>نیت ← زدن کف دست‌ها بر خاک ← مسح صورت ← مسح دست راست ← مسح دست چپ</small>',
+    t: 'tayammum',
+    hint: '۵ مرحله: نیت، زدن کف دست‌ها، مسح صورت، مسح دست راست، مسح دست چپ'
+  },
+  {
+    st: 'درس ۷ · فعالیت ۳ · غسل ترتیبی',
+    q: '🚿 مراحل غسل ترتیبی را به ترتیب روی آدمک کامل کن.<small>اول نیت، بعد سر و گردن، سپس نیمه‌ی راست بدن و در آخر نیمه‌ی چپ بدن.</small>',
+    t: 'ghusl',
+    hint: 'نیت ← سر و گردن ← نیمه‌ی راست بدن ← نیمه‌ی چپ بدن'
+  },
+  {
+    st: 'درس ۷ · فعالیت ۴ · غسل ارتماسی',
+    q: '🌊 غسل ارتماسی را با هم مرور کنیم!<small>دکمه را بزن تا بدن آدمک یک‌باره در آب فرو برود.</small>',
+    t: 'ertemasi',
+    hint: 'در غسل ارتماسی: نیت می‌کنیم، سپس تمام بدن را به‌صورت یک‌باره و یکپارچه در آب فرو می‌بریم.'
+  },
+
+  /* ===== ۲۰ سوال چهارگزینه‌ای درس هفتم: رنگین‌کمان جمعه ===== */
+  {
+    st: 'درس ۷ · پرسش ۱',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'عنوان درس هفتم هدیه‌های آسمان پنجم چیست؟', o: ['رنگین‌کمان جمعه','دو نامه','مال مردم','یک جهان جشن!'], a: 0 }
+    ],
+    hint: 'عنوان درس هفتم «رنگین‌کمان جمعه» است.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۲',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'در این درس، کدام روز هفته فضیلت ویژه‌ای دارد؟', o: ['دوشنبه','جمعه','چهارشنبه','شنبه'], a: 1 }
+    ],
+    hint: 'درس درباره اهمیت و آداب روز جمعه است.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۳',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'در روایت پیامبر (ص)، روز جمعه چگونه توصیف شده است؟', o: ['روز سرور روزها','روز کارهای دشوار','روز مخصوص سفر','روز بی‌اهمیت'], a: 0 }
+    ],
+    hint: 'در روایت آمده است که جمعه سرور روزهاست.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۴',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'یکی از آداب روز جمعه چیست؟', o: ['بی‌توجهی به پاکیزگی','آزار دادن دیگران','غسل جمعه','بلند صحبت کردن در نماز'], a: 2 }
+    ],
+    hint: 'غسل جمعه از آدابی است که در درس معرفی می‌شود.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۵',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'غسل جمعه را با چه نیتی انجام می‌دهیم؟', o: ['برای بازی کردن','برای پاکیزگی و انجام دستور دینی','برای دیر رسیدن','برای نمایش به دیگران'], a: 1 }
+    ],
+    hint: 'غسل جمعه از اعمال مستحب و از آداب روز جمعه است.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۶',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'یکی از کارهای پسندیده در روز جمعه کدام است؟', o: ['خواندن نماز جمعه با رعایت آداب آن','ایجاد مزاحمت برای نمازگزاران','رها کردن نظافت','دعوا با دوستان'], a: 0 }
+    ],
+    hint: 'شرکت در نماز جمعه و رعایت آداب آن از کارهای پسندیده است.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۷',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'هنگام حضور در نماز جمعه چگونه باید رفتار کنیم؟', o: ['با دیگران صحبت کنیم','نظم را برهم بزنیم','با آرامش و احترام رفتار کنیم','به نمازگزاران بی‌توجه باشیم'], a: 2 }
+    ],
+    hint: 'نماز جمعه به آرامش، نظم و احترام نیاز دارد.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۸',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'در نماز جمعه، خطبه‌ها را باید چگونه دنبال کنیم؟', o: ['با سروصدا','با دقت و توجه','با بازی کردن','با صحبت بلند با دوستان'], a: 1 }
+    ],
+    hint: 'شنیدن خطبه‌ها با توجه، از آداب حضور در نماز جمعه است.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۹',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'چرا باید در مراسم نماز جمعه نظم را رعایت کنیم؟', o: ['تا دیگران نتوانند شرکت کنند','برای کوتاه کردن مراسم به هر شکل','چون نظم و احترام به دیگران مهم است','تا بتوانیم صحبت کنیم'], a: 2 }
+    ],
+    hint: 'رعایت نظم نشانه احترام به عبادت و حقوق دیگران است.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۱۰',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'کدام رفتار با آداب مسجد و نماز جمعه سازگار است؟', o: ['پاکیزه بودن و رعایت احترام','دویدن و ایجاد سروصدا','ریختن زباله','مزاحمت برای دیگران'], a: 0 }
+    ],
+    hint: 'پاکیزگی و احترام، از رفتارهای شایسته در مکان عبادت است.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۱۱',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'در روز جمعه، فرستادن صلوات بر چه کسی سفارش شده است؟', o: ['فقط بر دوستان','بر پیامبر و خاندان ایشان','بر افراد ناشناس به جای عبادت','بر هیچ‌کس'], a: 1 }
+    ],
+    hint: 'فرستادن صلوات بر پیامبر (ص) و خاندان ایشان از اعمال پسندیده است.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۱۲',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'کدام کار برای استفاده بهتر از روز جمعه مناسب است؟', o: ['فراموش کردن عبادت','آزار اعضای خانواده','بی‌احترامی به دیگران','انجام کارهای نیک و عبادت'], a: 3 }
+    ],
+    hint: 'روز جمعه فرصت مناسبی برای عبادت و کارهای نیک است.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۱۳',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'چرا پاکیزگی پیش از رفتن به نماز جمعه اهمیت دارد؟', o: ['نشانه احترام به خود و دیگران است','برای جلب توجه دیگران است','باعث بی‌نظمی می‌شود','هیچ اهمیتی ندارد'], a: 0 }
+    ],
+    hint: 'پاکیزگی و آراستگی، نشانه احترام به مراسم عبادی و دیگران است.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۱۴',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'کدام گزینه نمونه‌ای از رعایت حق دیگران در نماز جمعه است؟', o: ['گرفتن جای دیگران با زور','رعایت نوبت و نظم','صحبت کردن هنگام خطبه','هل دادن نمازگزاران'], a: 1 }
+    ],
+    hint: 'رعایت نظم و حقوق دیگران از آداب حضور در جمع است.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۱۵',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'در روز جمعه بهتر است با اعضای خانواده و دیگران چگونه رفتار کنیم؟', o: ['با تندی','با بی‌توجهی','با مهربانی و احترام','با تمسخر'], a: 2 }
+    ],
+    hint: 'رفتار مهربانانه و محترمانه از کارهای نیک است.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۱۶',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'کدام کار در زمان خطبه‌های نماز جمعه نادرست است؟', o: ['گوش دادن','حفظ آرامش','توجه به سخنان خطیب','صحبت کردن و ایجاد حواس‌پرتی'], a: 3 }
+    ],
+    hint: 'صحبت کردن و ایجاد حواس‌پرتی، رعایت آداب خطبه‌ها نیست.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۱۷',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'آداب روز جمعه در این درس با چند رنگ رنگین‌کمان هماهنگ شده است؟', o: ['سه رنگ','هفت رنگ','پنج رنگ','ده رنگ'], a: 1 }
+    ],
+    hint: 'در راهنمای درس، هفت ادب روز جمعه با رنگ‌های رنگین‌کمان متناظر شده است.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۱۸',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'اگر به مسجد یا محل برگزاری نماز جمعه می‌رویم، چه چیزی را باید رعایت کنیم؟', o: ['پاکیزگی، آرامش و احترام','سروصدا و بی‌نظمی','بازی در میان نمازگزاران','ریختن زباله'], a: 0 }
+    ],
+    hint: 'پاکیزگی، آرامش و احترام از آداب حضور در مکان عبادت است.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۱۹',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'پیام اصلی درس «رنگین‌کمان جمعه» چیست؟', o: ['جمعه روزی مانند همه روزها و بدون آداب است','تنها ظاهر اهمیت دارد','با شناخت فضیلت جمعه، آداب آن را رعایت کنیم','در مراسم جمعی نظم لازم نیست'], a: 2 }
+    ],
+    hint: 'درس ما را با فضیلت روز جمعه و برخی آداب و اعمال آن آشنا می‌کند.'
+  },
+  {
+    st: 'درس ۷ · پرسش ۲۰',
+    q: '🎯 گزینه درست را بزن!',
+    t: 'quiz',
+    qs: [
+      { q: 'کدام گزینه مجموعه‌ای از رفتارهای مناسب روز جمعه را نشان می‌دهد؟', o: ['بی‌نظمی، سروصدا و بی‌توجهی','آزار دیگران و بی‌پاکیزگی','بی‌احترامی و صحبت هنگام خطبه','پاکیزگی، عبادت و رعایت احترام'], a: 3 }
+    ],
+    hint: 'پاکیزگی، عبادت و احترام به دیگران با آداب روز جمعه سازگار است.'
+  }
+];
+
+/* ============ توابع کمکی بازی ============ */
+function wrongHit(max){
+  wrong++; sfx.bad(); shake();
+  if(max && wrong >= max){
+    done = true; pts += 1; updatePts();
+    msg('😅 این‌بار نشد! برو مرحله بعد.', 'bad'); fin(); return true;
+  }
+  msg(wrong === 1 ? '❌ دوباره امتحان کن!' : '❌ یک فرصت دیگر!', 'bad');
+  return false;
+}
+function win(){
+  done = true;
+  const g = Math.max(2, 4 - wrong);
+  pts += g; updatePts();
+  sfx.ok();
+  msg('✅ آفرین! +' + fa(g) + ' امتیاز', 'ok');
+  fin();
+}
+function fin(){
+  document.querySelectorAll('#area button, #area .step, #area .mi, #area .cell, #area .drag-item, #area .match-item').forEach(b => { try{ b.disabled = true; }catch(e){} });
+  $('hint').style.display = 'none';
+  const n = $('next'); n.style.display = '';
+  n.textContent = i === Q.length - 1 ? '📜 دیدن کارنامه' : 'بعدی ◀';
+  n.scrollIntoView({behavior:'smooth', block:'center'});
+}
+function msg(t, c){ const m = $('msg'); m.textContent = t; m.className = 'msg ' + (c || ''); }
+function shake(){ const p = $('area'); p.classList.remove('shake'); void p.offsetWidth; p.classList.add('shake'); }
+function updatePts(){ $('pts').textContent = fa(pts); $('prog').style.width = (pts / 26 * 100) + '%'; }
+
+/* ============ بارگذاری سوال ============ */
+function load(){
+  timers.forEach(t => { clearInterval(t); clearTimeout(t); });
+  timers = [];
+  if(globalPointerCleanup){ globalPointerCleanup(); globalPointerCleanup = null; }
+  const q = Q[i]; done = false; wrong = 0; msg('');
+  $('next').style.display = 'none'; $('hint').style.display = '';
+  $('stage').textContent = q.st;
+  $('q').innerHTML = q.q;
+  const a = $('area'); a.innerHTML = '';
+  R[q.t](q, a);
+}
+
+/* ============ آدمک سه‌بعدی SVG ============ */
+function boySVG(parts){
+  return `<svg viewBox="0 0 200 340">
+    <defs>
+      <linearGradient id="skin2" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0" stop-color="#ffe6cc"/><stop offset="1" stop-color="#f5c9a0"/>
+      </linearGradient>
+      <linearGradient id="shirt2" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0" stop-color="#9ad4ff"/><stop offset="1" stop-color="#5a9fd8"/>
+      </linearGradient>
+      <linearGradient id="pants2" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0" stop-color="#5a7ab8"/><stop offset="1" stop-color="#3d5a8a"/>
+      </linearGradient>
+      <linearGradient id="shoe2" x1="0" x2="0" y1="0" y2="1">
+        <stop offset="0" stop-color="#8a5a2b"/><stop offset="1" stop-color="#5a3a1a"/>
+      </linearGradient>
+      <radialGradient id="cheek2" cx=".5" cy=".5" r=".5">
+        <stop offset="0" stop-color="#ff9ecb" stop-opacity=".8"/><stop offset="1" stop-color="#ff9ecb" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="eyeW" cx=".5" cy=".5" r=".5">
+        <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#e8e8f0"/>
+      </radialGradient>
+      <filter id="glow2" x="-50%" y="-50%" width="200%" height="200%">
+        <feGaussianBlur stdDeviation="3" result="b"/>
+        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+    </defs>
+    <ellipse cx="100" cy="332" rx="55" ry="7" fill="#0003"/>
+    <g class="part" data-part="footR">
+      <rect x="70" y="240" width="24" height="72" rx="10" fill="url(#pants2)"/>
+      <ellipse cx="82" cy="318" rx="20" ry="10" fill="url(#shoe2)"/>
+      <ellipse cx="78" cy="314" rx="6" ry="3" fill="#fff3" opacity=".6"/>
+    </g>
+    <g class="part" data-part="footL">
+      <rect x="106" y="240" width="24" height="72" rx="10" fill="url(#pants2)"/>
+      <ellipse cx="118" cy="318" rx="20" ry="10" fill="url(#shoe2)"/>
+      <ellipse cx="114" cy="314" rx="6" ry="3" fill="#fff3" opacity=".6"/>
+    </g>
+    <g class="part" data-part="body">
+      <path d="M55 130 Q100 112 145 130 L140 248 Q100 256 60 248 Z" fill="url(#shirt2)" stroke="#4a7ab8" stroke-width="1.5"/>
+      <path d="M55 130 Q100 112 145 130 L140 248 Q100 256 60 248 Z" fill="none" stroke="#fff" stroke-width="1" opacity=".3"/>
+      <path d="M85 132 Q100 142 115 132" stroke="#4a7ab8" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+    <g class="part" data-part="handR">
+      <path d="M58 142 Q40 170 36 210" stroke="url(#skin2)" stroke-width="18" fill="none" stroke-linecap="round"/>
+      <circle cx="36" cy="214" r="11" fill="url(#skin2)"/>
+      <circle cx="36" cy="214" r="7" fill="none" stroke="#d9a97a" stroke-width="1"/>
+    </g>
+    <g class="part" data-part="handL">
+      <path d="M142 142 Q160 170 164 210" stroke="url(#skin2)" stroke-width="18" fill="none" stroke-linecap="round"/>
+      <circle cx="164" cy="214" r="11" fill="url(#skin2)"/>
+      <circle cx="164" cy="214" r="7" fill="none" stroke="#d9a97a" stroke-width="1"/>
+    </g>
+    <g class="part" data-part="neck">
+      <rect x="88" y="105" width="24" height="25" rx="10" fill="url(#skin2)"/>
+    </g>
+    <g class="part" data-part="head">
+      <ellipse cx="100" cy="75" rx="42" ry="44" fill="url(#skin2)" stroke="#d9a97a" stroke-width="1.5"/>
+      <path d="M58 70 Q60 30 100 28 Q140 30 142 70 Q132 52 100 50 Q68 52 58 70Z" fill="#3d2a5a"/>
+      <path d="M58 70 Q60 30 100 28 Q140 30 142 70" fill="none" stroke="#2a1a3a" stroke-width="2"/>
+      <ellipse cx="58" cy="78" rx="6" ry="9" fill="url(#skin2)" stroke="#d9a97a" stroke-width="1"/>
+      <ellipse cx="142" cy="78" rx="6" ry="9" fill="url(#skin2)" stroke="#d9a97a" stroke-width="1"/>
+      <ellipse cx="58" cy="78" rx="3" ry="5" fill="none" stroke="#d9a97a" stroke-width="1"/>
+      <ellipse cx="142" cy="78" rx="3" ry="5" fill="none" stroke="#d9a97a" stroke-width="1"/>
+    </g>
+    <g class="part" data-part="face">
+      <path d="M74 62 Q84 56 94 62" stroke="#3d2a5a" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M106 62 Q116 56 126 62" stroke="#3d2a5a" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <ellipse cx="84" cy="74" rx="9" ry="10" fill="url(#eyeW)" stroke="#3d2a5a" stroke-width="1.5"/>
+      <ellipse cx="116" cy="74" rx="9" ry="10" fill="url(#eyeW)" stroke="#3d2a5a" stroke-width="1.5"/>
+      <circle cx="86" cy="76" r="5" fill="#3a2a5a"/>
+      <circle cx="118" cy="76" r="5" fill="#3a2a5a"/>
+      <circle cx="88" cy="74" r="2" fill="#fff"/>
+      <circle cx="120" cy="74" r="2" fill="#fff"/>
+      <circle cx="72" cy="90" r="8" fill="url(#cheek2)"/>
+      <circle cx="128" cy="90" r="8" fill="url(#cheek2)"/>
+      <path d="M100 78 Q96 88 100 92 Q104 88 100 78Z" fill="#e8b89a" stroke="#d9a97a" stroke-width="1"/>
+      <path d="M86 100 Q100 110 114 100" stroke="#b3598a" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M90 102 Q100 108 110 102" stroke="#ff9ecb" stroke-width="2" fill="none" stroke-linecap="round" opacity=".7"/>
+    </g>
+    <g class="part" data-part="heart">
+      <text x="100" y="185" text-anchor="middle" font-size="30">💖</text>
+    </g>
+    <g class="part" data-part="dirt">
+      <ellipse cx="100" cy="322" rx="60" ry="12" fill="#c9973a" opacity=".7"/>
+      <ellipse cx="100" cy="318" rx="50" ry="8" fill="#e8b84b" opacity=".8"/>
+      <text x="100" y="322" text-anchor="middle" font-size="14" fill="#7a4a14">🟤 خاک</text>
+    </g>
+  </svg>`;
+}
+
+/* ============ رندر انواع سوال ============ */
+const R = {
+  /* ---- وضو ---- */
+  wudu(q, a){
+    const steps = [
+      {id:0, name:'نیت کردن', ico:'🤲', part:'heart'},
+      {id:1, name:'شستن صورت', ico:'💧', part:'face'},
+      {id:2, name:'شستن دست راست', ico:'💧', part:'handR'},
+      {id:3, name:'شستن دست چپ', ico:'💧', part:'handL'},
+      {id:4, name:'مسح سر', ico:'✋', part:'head'},
+      {id:5, name:'مسح پای راست', ico:'🦶', part:'footR'},
+      {id:6, name:'مسح پای چپ', ico:'🦶', part:'footL'}
+    ];
+    const order = steps.map(s => s.id);
+    const shufOrder = shuf(order);
+    a.innerHTML = `
+      <div class="wudu-wrap">
+        <div class="wudu-figure">${boySVG()}</div>
+        <div class="wudu-seq" id="wuduSeq"></div>
+      </div>`;
+    const seq = $('wuduSeq');
+    const orderChosen = [];
+    shufOrder.forEach(id => {
+      const s = steps[id];
+      const el = document.createElement('div');
+      el.className = 'step'; el.dataset.id = id;
+      el.innerHTML = `<span class="ico">${s.ico}</span>${s.name}`;
+      el.onclick = () => {
+        if(done || el.classList.contains('done')) return;
+        if(orderChosen.includes(id)) return;
+        orderChosen.push(id);
+        el.classList.add('done');
+        a.querySelectorAll(`[data-part="${s.part}"]`).forEach(p => p.classList.add('on'));
+        sfx.tap();
+        if(orderChosen.length === steps.length){
+          if(orderChosen.join(',') === order.join(',')) win();
+          else {
+            wrong++; sfx.bad(); shake();
+            msg('❌ ترتیب درست نیست! دوباره تلاش کن.','bad');
+            orderChosen.length = 0;
+            seq.querySelectorAll('.step').forEach(x => x.classList.remove('done'));
+            a.querySelectorAll('.wudu-figure .part').forEach(p => p.classList.remove('on'));
+            if(wrong >= 3) wrongHit(3);
+          }
+        }
+      };
+      seq.appendChild(el);
+    });
+  },
+
+  /* ---- تیمم ---- */
+  tayammum(q, a){
+    const steps = [
+      {id:0, name:'نیت کردن', ico:'🤲', part:'heart'},
+      {id:1, name:'زدن کف دست‌ها بر خاک', ico:'🖐️', part:'handR'},
+      {id:2, name:'مسح صورت', ico:'😊', part:'face'},
+      {id:3, name:'مسح دست راست از مچ', ico:'💪', part:'handR'},
+      {id:4, name:'مسح دست چپ از مچ', ico:'🫱', part:'handL'}
+    ];
+    const order = steps.map(s => s.id);
+    a.innerHTML = `
+      <div class="tayammum-wrap">
+        <div class="tayammum-figure">${boySVG()}</div>
+        <div class="wudu-seq" id="tSeq"></div>
+      </div>`;
+    const seq = $('tSeq');
+    const orderChosen = [];
+    shuf(order).forEach(id => {
+      const s = steps[id];
+      const el = document.createElement('div');
+      el.className = 'step'; el.dataset.id = id;
+      el.innerHTML = `<span class="ico">${s.ico}</span>${s.name}`;
+      el.onclick = () => {
+        if(done || el.classList.contains('done')) return;
+        if(orderChosen.includes(id)) return;
+        orderChosen.push(id); el.classList.add('done');
+        a.querySelectorAll(`[data-part="${s.part}"]`).forEach(p => p.classList.add('on'));
+        a.querySelectorAll('[data-part="dirt"]').forEach(p => p.classList.add('on'));
+        sfx.tap();
+        if(orderChosen.length === steps.length){
+          if(orderChosen.join(',') === order.join(',')) win();
+          else {
+            wrong++; sfx.bad(); shake(); msg('❌ ترتیب درست نیست!','bad');
+            orderChosen.length = 0; seq.querySelectorAll('.step').forEach(x => x.classList.remove('done'));
+            a.querySelectorAll('.tayammum-figure .part').forEach(p => p.classList.remove('on'));
+            if(wrong >= 3) wrongHit(3);
+          }
+        }
+      };
+      seq.appendChild(el);
+    });
+  },
+
+  /* ---- غسل ترتیبی (با دوش) ---- */
+  ghusl(q, a){
+    const steps = [
+      {id:0, name:'نیت کردن', ico:'🤲', parts:['heart'], shower:false},
+      {id:1, name:'سر و گردن', ico:'💧', parts:['head','face','neck'], shower:true},
+      {id:2, name:'نیمه‌ی راست بدن', ico:'💧', parts:['handR','footR'], shower:true},
+      {id:3, name:'نیمه‌ی چپ بدن', ico:'💧', parts:['handL','footL'], shower:true}
+    ];
+    const order = steps.map(s => s.id);
+    a.innerHTML = `
+      <div class="ghusl-wrap">
+        <div class="ghusl-stage" id="ghuslStage">
+          <div class="shower" id="shower">🚿</div>
+          <div class="drops" id="drops">
+            <i>💧</i><i>💧</i><i>💧</i><i>💧</i><i>💧</i><i>💧</i>
+          </div>
+          <div class="ghusl-figure">${boySVG()}</div>
+        </div>
+        <div class="wudu-seq" id="gSeq"></div>
+        <div class="ghusl-note">🌸 نکته: قبل از غسل، نجاست و هر چیزی که مانع رسیدن آب به پوست است باید برطرف شود. نیت قلبی کافی است و نیازی به گفتن آن نیست.</div>
+      </div>`;
+    const seq = $('gSeq');
+    const orderChosen = [];
+    shuf(order).forEach(id => {
+      const s = steps[id];
+      const el = document.createElement('div');
+      el.className = 'step'; el.dataset.id = id;
+      el.innerHTML = `<span class="ico">${s.ico}</span>${s.name}`;
+      el.onclick = () => {
+        if(done || el.classList.contains('done')) return;
+        if(orderChosen.includes(id)) return;
+        orderChosen.push(id); el.classList.add('done');
+        s.parts.forEach(p => {
+          a.querySelectorAll(`[data-part="${p}"]`).forEach(x => x.classList.add('on'));
+        });
+        if(s.shower){
+          const sh = a.querySelector('#shower');
+          const dr = a.querySelector('#drops');
+          if(sh){ sh.classList.add('on'); setTimeout(() => sh.classList.remove('on'), 900); }
+          if(dr){
+            dr.classList.add('on');
+            clearTimeout(dr._t);
+            dr._t = setTimeout(() => dr.classList.remove('on'), 1200);
+          }
+        }
+        sfx.tap();
+        if(orderChosen.length === steps.length){
+          if(orderChosen.join(',') === order.join(',')) win();
+          else {
+            wrong++; sfx.bad(); shake(); msg('❌ ترتیب درست نیست! دوباره تلاش کن.','bad');
+            orderChosen.length = 0; seq.querySelectorAll('.step').forEach(x => x.classList.remove('done'));
+            a.querySelectorAll('.ghusl-figure .part').forEach(p => p.classList.remove('on'));
+            if(wrong >= 3) wrongHit(3);
+          }
+        }
+      };
+      seq.appendChild(el);
+    });
+  },
+
+  /* ---- غسل ارتماسی ---- */
+  ertemasi(q, a){
+    a.innerHTML = `
+      <div class="ghusl-wrap">
+        <div class="ghusl-stage" id="ghuslStage">
+          <div class="shower" id="shower">🚿</div>
+          <div class="drops" id="drops">
+            <i>💧</i><i>💧</i><i>💧</i><i>💧</i><i>💧</i><i>💧</i>
+          </div>
+          <div class="ghusl-figure">${boySVG()}</div>
+        </div>
+        <div class="row">
+          <button class="btn" id="doErtemasi">🌊 فرو بردن یک‌باره‌ی بدن در آب</button>
+        </div>
+        <div class="ghusl-note">🌸 در غسل ارتماسی: نیت می‌کنیم، سپس تمام بدن را به‌صورت یک‌باره و یکپارچه در آب فرو می‌بریم، به‌طوری‌که آب به تمام قسمت‌های بدن برسد.</div>
+      </div>`;
+    const btn = a.querySelector('#doErtemasi');
+    const fig = a.querySelector('.ghusl-figure');
+    const sh = a.querySelector('#shower');
+    const dr = a.querySelector('#drops');
+    let used = false;
+    btn.onclick = () => {
+      if(done || used) return;
+      used = true;
+      btn.disabled = true;
+      fig.querySelectorAll('.part').forEach(p => p.classList.add('on'));
+      sh.classList.add('on');
+      dr.classList.add('on');
+      sfx.ok();
+      setTimeout(() => {
+        sh.classList.remove('on');
+        dr.classList.remove('on');
+        win();
+      }, 1400);
+    };
+  },
+
+  /* ---- چهارگزینه‌ای ---- */
+  quiz(q, a){
+    let idx = 0, correctCount = 0;
+    const total = q.qs.length;
+    const renderQ = () => {
+      const cur = q.qs[idx];
+      a.innerHTML = `
+        <div class="quiz-box">
+          <div class="quiz-q">${cur.q}</div>
+          <div class="quiz-opts" id="quizOpts"></div>
+        </div>`;
+      const opts = $('quizOpts');
+      shuf(cur.o).forEach(text => {
+        const el = document.createElement('button');
+        el.className = 'quiz-opt'; el.textContent = text;
+        el.dataset.correct = text === cur.o[cur.a] ? '1' : '0';
+        let yOff = 0, dir = Math.random() < .5 ? 1 : -1;
+        const spd = .4 + Math.random() * .5;
+        const anim = setInterval(() => {
+          yOff += dir * spd;
+          if(Math.abs(yOff) > 10){ dir *= -1; }
+          el.style.transform = `translateY(${yOff}px)`;
+        }, 30);
+        timers.push(anim);
+        el.onclick = () => {
+          if(done) return;
+          if(el.dataset.correct === '1'){
+            sfx.ok(); el.style.background = '#d4f5e9'; el.style.borderColor = '#2e9e6b';
+            correctCount++;
+            opts.querySelectorAll('button').forEach(b => b.disabled = true);
+            if(idx < total - 1){ idx++; setTimeout(renderQ, 700); }
+            else {
+              if(correctCount === total) win();
+              else { wrong += (total - correctCount); if(wrong >= 3) wrongHit(3); else win(); }
+            }
+          } else {
+            wrong++; sfx.bad(); el.style.background = '#ffd9d9';
+            msg('❌ گزینه اشتباه!','bad');
+            if(wrong >= 3) wrongHit(3);
+          }
+        };
+        opts.appendChild(el);
+      });
+    };
+    renderQ();
+  }
+};
+
+/* ============ کارنامه با تاریخ شمسی ============ */
+function renderReport(){
+  const d = new Date();
+  let dateStr = '';
+  try {
+    dateStr = d.toLocaleDateString('fa-IR', { year:'numeric', month:'2-digit', day:'2-digit' });
+  } catch(e){
+    dateStr = fa(d.getFullYear()) + '/' + fa(d.getMonth()+1) + '/' + fa(d.getDate());
+  }
+  let dayName = '';
+  try {
+    dayName = d.toLocaleDateString('fa-IR', { weekday:'long' });
+  } catch(e){
+    const days = ['یکشنبه','دوشنبه','سه‌شنبه','چهارشنبه','پنجشنبه','جمعه','شنبه'];
+    dayName = days[d.getDay()];
+  }
+  $('r-name').textContent = name;
+  $('r-date').textContent = dateStr;
+  $('r-day').textContent = dayName;
+  $('r-score').textContent = fa(pts);
+  const stars = pts >= 22 ? 3 : pts >= 15 ? 2 : 1;
+  $('r-stars').textContent = '⭐'.repeat(stars) + '☆'.repeat(3 - stars);
+  $('r-hafez').innerHTML = '<div>🌈 آفرین بر تو که آداب وضو، تیمم و غسل و درس رنگین‌کمان جمعه را آموختی!</div>';
+  const fb = pts >= 22 ? 'عالی! تو یک قهرمان واقعی هستی. ✨' :
+             pts >= 15 ? 'خوب بود! با کمی تلاش بیشتر عالی می‌شوی. 💪' :
+             'تلاش خوبی بود! دفعه بعد بهتر می‌شوی. 🌱';
+  $('r-feedback').innerHTML = `<div>${fb}</div>`;
+}
+
+/* ============ ذخیره عکس ============ */
+$('saveImg').onclick = () => {
+  const a4 = $('a4');
+  if(typeof html2canvas === 'undefined'){
+    const s = document.createElement('script');
+    s.src = 'https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js';
+    s.onload = () => saveNow();
+    document.head.appendChild(s);
+  } else saveNow();
+  function saveNow(){
+    html2canvas(a4, {scale: 2, backgroundColor: '#ffffff'}).then(canvas => {
+      const link = document.createElement('a');
+      link.download = 'کارنامه-' + name + '.png';
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+    });
+  }
+};
+
+/* ============ دکمه‌ها ============ */
+$('nm').addEventListener('keydown', () => sfx.tap());
+$('nm').addEventListener('keydown', e => { if(e.key === 'Enter') $('go').click(); });
+$('go').onclick = () => {
+  const v = $('nm').value.trim();
+  if(v.length < 2){ $('nm').focus(); $('nm').classList.add('shake'); sfx.bad(); return; }
+  name = v;
+  startMusic();
+  sfx.ok();
+  $('who').textContent = '👤 ' + name;
+  i = 0; pts = 0; updatePts();
+  show('s-game');
+  load();
+};
+$('mute').onclick = () => {
+  musicOn = !musicOn;
+  $('mute').textContent = musicOn ? '🔊' : '🔇';
+};
+$('hint').onclick = () => {
+  if(!done){ sfx.tap(); msg('💡 ' + Q[i].hint); }
+};
+$('next').onclick = () => {
+  sfx.tap();
+  if(i < Q.length - 1){ i++; load(); }
+  else {
+    show('s-report');
+    renderReport();
+  }
+};
+$('again').onclick = () => {
+  show('s-start');
+  $('nm').value = '';
+  $('nm').focus();
+  pts = 0; i = 0;
+};
+
+/* ============ استایل اضافی ============ */
+const extraStyle = document.createElement('style');
+extraStyle.textContent = `
+  .quiz-box{text-align:center}
+  .quiz-q{font-size:1.2rem;font-weight:700;margin:10px 0;color:#3a2a5a}
+  .quiz-opts{display:flex;flex-direction:column;gap:10px;align-items:center;margin:10px 0}
+  .quiz-opt{font:inherit;font-weight:700;font-size:1rem;padding:12px 22px;border-radius:16px;border:3px solid #b9a6e8;background:#fff;color:#3a2a5a;cursor:pointer;min-width:180px;box-shadow:0 4px 0 #d9c8ff;transition:.12s}
+  .quiz-opt:active{transform:translateY(4px);box-shadow:none}
+  .quiz-opt:disabled{opacity:.5;cursor:default}
+  .ghusl-note{font-size:.82rem;font-weight:700;color:#7a6a9a;text-align:center;line-height:1.9;background:#fff8e7;border:2px dashed #e8b84b;border-radius:14px;padding:10px 12px;margin-top:8px}
+`;
+document.head.appendChild(extraStyle);
+
+</script>
+</body>
+</html>
